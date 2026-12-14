@@ -14,6 +14,27 @@
 #cr-vault-unveiling{max-width:620px;margin:24px auto 0;border:1px solid #c29a47;background:#fff9e9;border-radius:16px;padding:15px}#cr-vault-unveiling h3{font:700 1.5rem Georgia,serif;margin:4px 0}#cr-vault-unveiling p{margin:6px auto;max-width:490px}.cr-gift{font-size:57px;display:block;margin:auto;transition:transform .45s ease}.cr-open .cr-gift{transform:scale(0) rotate(-20deg);height:0;overflow:hidden}.cr-reveal{display:none}.cr-open .cr-reveal{display:block;animation:crHolidaySlide .55s ease}.cr-reveal img{display:block;max-width:min(100%,420px);height:auto;margin:10px auto;border-radius:9px}#cr-year-review details{max-width:650px;margin:18px auto;text-align:left}#cr-year-review summary{cursor:pointer;font-weight:bold}#cr-year-review details li{margin:7px 0}#cr-year-review details a{color:#244c3a;font-weight:bold}
 @media(max-width:550px){.cr-ring-stage{height:380px;perspective:850px}.cr-ring-card{height:328px}.cr-ring-card h3{font-size:1.3rem}.cr-ring-card p{font-size:.88rem}}
 @media(prefers-reduced-motion:reduce){.cr-ring,.cr-gift,.cr-holiday-top .cr-holiday-copy,.cr-open .cr-reveal{transition:none;animation:none}}
+
+/* Iteration 2: Generator palette, original Iteration 1 backgrounds preserved. */
+#cr-year-review{--cr-forest:#294d3d;--cr-orange:#a84f2b;--cr-gold:#835c20;--cr-cream:#fff7e8}
+.cr-holiday-top strong{color:#a84f2b}
+#cr-year-review h2{color:var(--cr-orange)}
+#cr-year-review>p:first-child{color:var(--cr-gold)!important}
+.cr-ring-card{--cr-accent:var(--cr-orange)}
+.cr-ring-card[data-i="1"],.cr-ring-card[data-i="4"],.cr-ring-card[data-i="5"]{--cr-accent:var(--cr-forest)}
+.cr-ring-card[data-i="6"],.cr-ring-card[data-i="8"]{--cr-accent:var(--cr-gold)}
+.cr-ring-card.active{border-color:var(--cr-accent)}
+.cr-ring-symbol{background:var(--cr-accent);color:var(--cr-cream)}
+.cr-ring-card h3{color:var(--cr-orange);font-weight:700}
+.cr-ring-card[data-i="6"] h3,.cr-ring-card[data-i="8"] h3{color:var(--cr-gold)}
+.cr-ring-no{color:var(--cr-gold)}
+.cr-ring-links a{background:var(--cr-accent);color:var(--cr-cream)}
+.cr-controls button{border-color:var(--cr-orange);color:var(--cr-orange)}
+.cr-dots button[aria-current=true]{background:var(--cr-orange);border-color:var(--cr-orange);color:var(--cr-cream)}
+#cr-vault-unveiling h3{color:var(--cr-gold)}
+#cr-vault-unveiling button{background:var(--cr-gold);border-color:var(--cr-gold);color:var(--cr-cream)}
+#cr-year-review summary{color:var(--cr-orange)}
+#cr-year-review details a{color:var(--cr-orange)}
 </style></head><body><div class="cr-holiday-top" role="status"><div class="cr-holiday-copy"><strong>Almost 2,000 Followers! &nbsp; Happy Holidays!</strong>Thank you to everyone who received a Chalk &amp; Roots resource this year.</div></div>
 <section id="cr-year-review" data-piece="three/panel-ring" aria-label="Chalk and Roots 2026 year-end review">
 <p style="font-weight:bold;letter-spacing:.12em;margin:0 0 6px;color:#45654b">CHALK &amp; ROOTS • 2026</p><h2>A Year of Planting Seeds</h2><p class="cr-intro">Turn the 3D ring to revisit our resources, peek inside the Gold Vault and unwrap a Christmas surprise.</p>

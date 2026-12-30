@@ -115,6 +115,27 @@
 .prompt-library-note{text-align:center;color:var(--muted);font-size:.92rem;margin-top:22px}
 @media(max-width:650px){.prompt-grid{grid-template-columns:1fr}.prompt-library{padding:42px 0}}
 
+
+/* Daily resource spotlight */
+.cr-feature{margin:24px 0 30px;background:#e2ead7;border:1px solid #bdcfae;border-top:5px solid #a6532c;border-radius:24px;padding:clamp(20px,4vw,34px);box-shadow:0 12px 30px rgba(74,52,40,.08)}
+.cr-feature-head{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.cr-feature-head h3{margin:0;color:#9a4524;font-size:1.12rem;font-weight:900;text-transform:uppercase;letter-spacing:.07em}
+.cr-feature-date{color:#4a3428;font-size:.88rem;font-weight:800}
+.cr-feature-grid{display:grid;grid-template-columns:minmax(190px,.8fr) minmax(0,1.2fr);gap:26px;align-items:center;margin-top:18px}
+.cr-feature-art{background:#f3e3c3;border-radius:16px;min-height:185px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:22px;overflow:hidden;gap:12px}
+.cr-feature-papers{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px}
+.cr-feature-paper{display:block;position:relative;padding:17px 9px;background:#bfceaa;color:#293c29;font-weight:900;font-size:.91rem;transform:rotate(-7deg);box-shadow:0 3px 4px #4a342825;clip-path:polygon(0 5%,20% 0,42% 4%,68% 0,100% 4%,96% 28%,100% 61%,97% 100%,65% 96%,41% 100%,18% 96%,0 100%)}
+.cr-feature-paper:nth-child(2){background:#edc476;transform:rotate(5deg)}.cr-feature-paper:nth-child(3){background:#dfaa86;transform:rotate(-4deg)}
+.cr-feature-paper:before{content:"";position:absolute;top:0;left:35%;width:30%;height:9px;background:#e5d7ef}
+.cr-feature-art-caption{color:#674826;font-weight:800;text-align:center}
+.cr-feature-content h4{font-family:'Playfair Display',Georgia,serif;color:#9a4524;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.13;margin:10px 0}
+.cr-feature-content p{margin:8px 0;color:#35302b}
+.cr-feature-badge{display:inline-block;padding:5px 12px;border-radius:999px;background:#faedce;border:1px solid #cc9f57;color:#593c20;font-size:.78rem;font-weight:900}
+.cr-feature-content .btn{background:#a6532c;color:#fff7e9;margin-top:10px}
+.cr-feature-partner{background:#e9ddf0;border-left:4px solid #8556a4;color:#462963;border-radius:12px;padding:14px 18px;margin-top:20px}
+.cr-feature-partner a{color:#462963;font-weight:900}.cr-feature-partner small{display:block;margin-top:4px}
+.cr-feature-archive{margin-top:18px;color:#4a3428}.cr-feature-archive summary{font-weight:900;cursor:pointer}.cr-feature-archive ul{margin-bottom:0}
+@media(max-width:650px){.cr-feature-grid{grid-template-columns:1fr}.cr-feature-art{min-height:150px}}
 </style>
 </head>
 <body>
@@ -182,7 +203,64 @@
 <div class="tl-item" data-i="3"><span class="tl-icon">🌱</span><div class="tl-body"><strong>Today: Chalk & Roots</strong>Today, I continue that journey by helping educators harness artificial intelligence to save time, inspire creativity, and keep students at the center of learning.</div></div>
 </div><blockquote style="margin:18px 0;padding:14px 20px;border-left:4px solid var(--sage);color:var(--brown);background:var(--pale);border-radius:0 10px 10px 0">"Long before artificial intelligence entered classrooms, I was helping students think like programmers through Karel."</blockquote><div class="embed-card" style="margin-top:28px;max-width:480px"><h3>Karel and Computational Thinking</h3><p>This short video represents part of my journey, and the curiosity that has guided my career. From my first programming classes in Jamaica to today's AI-powered classrooms, I've always been fascinated by how technology can transform learning.</p><a href="#home" class="btn secondary" style="display:inline-block;margin-top:6px">↑ Watch the video at the top of the page</a></div><div style="flex:1 1 320px;min-width:280px"><div class="video-lead-in" style="position:relative;border-radius:20px;overflow:hidden;background:#231b17;border:6px solid #fff;min-height:220px" id="journeyVideo"><div class="video-box" style="height:100%"><video controls playsinline preload="metadata" style="width:100%;height:100%;display:block;object-fit:cover"><source src="https://database.blotato.io/storage/v1/object/public/public_media/f08d1a2e-b4d3-48ca-9365-1d6878e4dc27/videogen2-render-936aa630-0bdf-42b0-8df1-2591b86cbd53.mp4" type="video/mp4">Your browser cannot play this video.</video></div></div><a href="#blog" class="btn secondary" style="display:block;text-align:center;margin-top:14px">Read more on the Blog →</a></div></div></div></section>
 <section id="ask-angella" class="section"><div class="wrap"><p class="tag">Lesson Planning Made Easier</p><h2 class="title" style="font-size:1.9rem;margin-bottom:10px">Chalk &amp; Roots Standards Generator</h2><p class="lead">Search the 739-record Common Core ELA standards library for grades K–8, select an exact standard, and generate a classroom-ready Lesson Plan, Student Practice and Teacher Key.</p><div class="contact-box" id="standardsGeneratorBox" style="scroll-margin-top:100px;max-width:780px;margin-top:22px"><p>Choose a standard from the connected library. Generate a lesson, review all three formatted sections, then download them together as a PDF or editable PowerPoint (.pptx).</p><a class="btn primary" href="/go/generator" style="display:inline-flex">Open the Standards Generator &#8594;</a><p style="font-size:.9rem;margin-top:14px">The generator opens in its dedicated Chalk &amp; Roots workspace. Teacher review remains essential before classroom use.</p></div></div></section><section id="shop" class="section alt"><div class="wrap"><p class="tag">Shop &amp; Ko-fi</p><span class="breaking-news-badge">🚨 Breaking News</span><h2 class="title">Teacher resources that actually save time.</h2><p class="lead" style="font-size:1.45rem">Practical, beautiful, and <b>ready to use</b> in your classroom tomorrow.</p><div class="free-gate-row" style="display:flex;justify-content:center;margin-top:18px"><div class="contact-box" style="flex:1;min-width:220px;max-width:360px;padding:20px;text-align:center;display:flex;flex-direction:column;justify-content:center"><p style="margin:0 0 10px;font-weight:900;color:var(--brown)">🌐 Translate this page</p><select onchange="doTranslate(this.value)" style="width:100%;padding:10px 12px;border:2px solid var(--sage2);border-radius:10px;font-family:inherit;background:#fff"><option value="">Select a language&#8230;</option><option value="es">Espa&#241;ol</option><option value="fr">Fran&#231;ais</option><option value="zh-CN">&#20013;&#25991; (&#31616;&#20307;)</option><option value="vi">Ti&#7871;ng Vi&#7879;t</option><option value="ar">&#1575;&#1604;&#1593;&#1585;&#1576;&#1610;&#1577;</option><option value="tl">Tagalog</option></select></div></div><div class="cards" style="margin-top:32px"><div class="card"><div class="icon">🤖</div><span class="pill" style="background:var(--pale);border-color:var(--sage);margin-bottom:10px;display:inline-block">FREE</span><h3>AI Lesson Plan Starter Kit</h3><p>5 ready-to-use AI prompts for K&#8211;12 teachers plus a cheat sheet. Your first step into AI-assisted planning.</p><p style="font-weight:900;color:var(--brown);margin-top:14px">FREE</p><a class="btn primary free-download-link" href="https://docs.google.com/presentation/d/1l24uiA39su9zVUl4IgcxwZJR_GyGu0RD/edit?usp=sharing&ouid=111561370499612792927&rtpof=true&sd=true" target="_blank" rel="noopener" style="margin-top:10px">Download Free &#8594;</a></div><div class="card"><div class="icon">📚</div><span class="pill" style="background:var(--pale);border-color:var(--sage);margin-bottom:10px;display:inline-block">FREE</span><h3>ELD Starter Kit</h3><p>Complete K&#8211;12 framework with 5-day routines, sentence frames library, ELD planner, and 10 AI prompts.</p><a class="btn primary free-download-link" href="https://drive.google.com/file/d/1EE2SKg5vvJX7OB0bVklZqUqm9OoLrExS/view?usp=sharing" target="_blank" rel="noopener" style="margin-top:10px">Download Free &#8594;</a></div><div class="card"><div class="icon">🌿</div><span class="pill" style="background:var(--sage2);border-color:var(--sage);margin-bottom:10px;display:inline-block">MEMBERSHIP</span><h3>Chalk &amp; Roots Classroom</h3><p>Monthly membership with early access to resources, live Q&amp;A sessions, and a private educator community.</p><p style="font-weight:900;color:var(--brown);margin-top:10px">Bronze $1 &#8226; Silver $5 &#8226; 🌟 Gold $10 / month</p><a class="btn primary" href="https://ko-fi.com/chalkandroots/tiers" target="_blank" rel="noopener" style="margin-top:10px">Join Membership &#8594;</a></div><div class="card"><div class="icon">🧑‍🏫</div><span class="pill" style="background:var(--sage2);border-color:var(--sage);margin-bottom:10px;display:inline-block">1:1 SESSION</span><h3>1:1 Tutoring Session</h3><p>Personalized support for your classroom — lesson planning, AI integration, Science of Reading strategies, or whatever you're working through.</p><p style="font-weight:900;color:var(--brown);margin-top:10px">$18 / session</p><a class="btn primary" href="https://calendar.app.google/3UsMqPf1GebNbfrn6" target="_blank" rel="noopener" style="margin-top:10px">Book a Session &#8594;</a></div></div><div style="text-align:center;margin-top:36px"><p class="lead" style="margin:0 auto 16px;text-align:center">Unit plans, prompt packs, vocabulary routines, ELD tools, and more &#8212; with new resources added every month.</p><a class="btn secondary" href="https://ko-fi.com/chalkandroots/shop" target="_blank" rel="noopener">☕ Visit Ko-fi Shop</a></div></div></section>
-<section id="resources" class="section"><div class="wrap"><div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px"><h2 class="title" style="margin-bottom:0">Teacher Resource Hub</h2><a href="/shop" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit"><img src="assets/kofi-mug.gif" alt="Falling Ko-fi mug animation" style="width:48px;height:auto"><b>☕ Shop</b></a></div><p class="lead">This site is designed to grow into <b style="color:#2952CC">your hub for free downloads</b>, Ko-fi products, blog posts, and AI teacher tools.</p><div class="resource-grid">
+<section id="resources" class="section"><div class="wrap"><div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px"><h2 class="title" style="margin-bottom:0">Teacher Resource Hub</h2><a href="/shop" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit"><img src="assets/kofi-mug.gif" alt="Falling Ko-fi mug animation" style="width:48px;height:auto"><b>☕ Shop</b></a></div><p class="lead">This site is designed to grow into <b style="color:#2952CC">your hub for free downloads</b>, Ko-fi products, blog posts, and AI teacher tools.</p>
+<section class="cr-feature" id="feature-of-the-day" aria-labelledby="cr-feature-heading">
+  <div class="cr-feature-head"><h3 id="cr-feature-heading">Feature of the Day</h3><time id="cr-feature-date" class="cr-feature-date"></time></div>
+  <div class="cr-feature-grid">
+    <div class="cr-feature-art" aria-hidden="true">
+      <div class="cr-feature-papers"><span class="cr-feature-paper" id="cr-feature-word1">MATCH</span><span class="cr-feature-paper" id="cr-feature-word2">SORT</span><span class="cr-feature-paper" id="cr-feature-word3">BUILD</span></div>
+      <span class="cr-feature-art-caption" id="cr-feature-art-caption">Interactive classroom warm-up</span>
+    </div>
+    <div class="cr-feature-content">
+      <span class="cr-feature-badge" id="cr-feature-badge">NEW · FREE</span>
+      <h4 id="cr-feature-title">Piece It Together!</h4>
+      <p id="cr-feature-intro">Turn your classroom warm-up into a game. Match clues, sort words and build sentences with animated torn-paper pieces.</p>
+      <p id="cr-feature-use"><strong>Classroom idea:</strong> Start a timed warm-up, then discuss the answers together. Choose a grade band from K–12 or create your own questions for any subject.</p>
+      <a id="cr-feature-link" class="btn" href="/go/piece-it-together">Play the Free Game</a>
+    </div>
+  </div>
+  <div class="cr-feature-partner" id="cr-feature-partner">
+    <strong>Behind the Creation: Blotato</strong><br>Inspired by Blotato’s TornPaper Cutouts effect. <a href="https://blotato.com/?ref=angella" target="_blank" rel="sponsored noopener noreferrer">Explore Blotato’s 7-day trial</a>.
+    <small>Affiliate disclosure: Chalk &amp; Roots may earn a commission through this link.</small>
+  </div>
+  <details class="cr-feature-archive"><summary>Explore the spotlight collection</summary><ul>
+    <li><a href="/go/piece-it-together">Piece It Together!</a> — interactive classroom warm-up</li>
+    <li><a href="/go/escape-room">ELA Escape Room</a> — grades 6–7</li>
+    <li><a href="/go/bell-ringers">Free Bell Ringers</a> — quick classroom starters</li>
+    <li><a href="/go/lesson-plan-template">Free Lesson Plan Template</a> — teacher planning</li>
+  </ul></details>
+</section>
+<script>
+(function(){
+  const features=[
+    {title:"Piece It Together!",badge:"NEW · FREE",words:["MATCH","SORT","BUILD"],art:"Interactive classroom warm-up",intro:"Turn your classroom warm-up into a game. Match clues, sort words and build sentences with animated torn-paper pieces.",use:"Start a timed warm-up, then discuss the answers together. Choose a grade band from K–12 or create your own questions for any subject.",url:"/go/piece-it-together",cta:"Play the Free Game",blotato:true},
+    {title:"ELA Escape Room",badge:"FREE · GRADES 6–7",words:["READ","SOLVE","ESCAPE"],art:"ELA classroom challenge",intro:"Bring vocabulary, grammar, and story elements together in a playable escape room.",use:"Use the challenge as a first-day icebreaker or a review activity. Ask partners to explain the clues they solved.",url:"/go/escape-room",cta:"Explore the Escape Room"},
+    {title:"Free Bell Ringers",badge:"FREE",words:["FOCUS","THINK","SHARE"],art:"Quick classroom starters",intro:"Give students a focused start with quick warm-up activities designed for the beginning of class.",use:"Use a bell ringer as students settle in, then invite a brief share-out to connect the activity to the lesson.",url:"/go/bell-ringers",cta:"Browse the Free Bell Ringers"},
+    {title:"Free Lesson Plan Template",badge:"FREE · TEACHER TOOL",words:["PLAN","TEACH","REFLECT"],art:"Teacher planning resource",intro:"Organize lesson preparation using the Chalk & Roots lesson plan template.",use:"Choose tomorrow’s learning objective, plan the practice and decide how you’ll check understanding.",url:"/go/lesson-plan-template",cta:"Browse the Template"}
+  ];
+  const byId=id=>document.getElementById(id);
+  const date=new Date();
+  const fmt=new Intl.DateTimeFormat("en-US",{timeZone:"America/Phoenix",year:"numeric",month:"numeric",day:"numeric"});
+  const parts=Object.fromEntries(fmt.formatToParts(date).map(p=>[p.type,p.value]));
+  const day=Date.UTC(+parts.year,+parts.month-1,+parts.day);
+  const launch=Date.UTC(2026,11,30);
+  const offset=Math.max(0,Math.floor((day-launch)/86400000));
+  const f=features[offset%features.length];
+  byId("cr-feature-date").textContent=new Intl.DateTimeFormat("en-US",{timeZone:"America/Phoenix",month:"long",day:"numeric",year:"numeric"}).format(date);
+  byId("cr-feature-date").dateTime=new Date(day).toISOString().slice(0,10);
+  byId("cr-feature-title").textContent=f.title;
+  byId("cr-feature-badge").textContent=f.blotato&&offset>=features.length?"FREE":f.badge;
+  byId("cr-feature-intro").textContent=f.intro;
+  byId("cr-feature-use").replaceChildren(Object.assign(document.createElement("strong"),{textContent:"Classroom idea: "}),document.createTextNode(f.use));
+  byId("cr-feature-link").textContent=f.cta;
+  byId("cr-feature-link").href=f.url;
+  byId("cr-feature-art-caption").textContent=f.art;
+  f.words.forEach((w,i)=>byId("cr-feature-word"+(i+1)).textContent=w);
+  byId("cr-feature-partner").hidden=!f.blotato;
+})();
+</script>
+<div class="resource-grid">
+<a id="res-piece-it-together" data-key="piece-it-together" class="resource" href="/go/piece-it-together" style="background:linear-gradient(180deg,#f5e6c5,var(--sage2))"><b>✂️ Piece It Together! — Free Game</b><span>Interactive K–12 warm-up: match, sort and build sentences. Adjustable timer and custom teacher rounds.</span></a>
 <a id="res-ai-prompt-vault" data-key="ai-prompt-vault" class="resource" href="https://docs.google.com/document/d/12_3XQwSCpwXOxosgokJFOubdz6vAUQfG/edit?usp=sharing&ouid=111561370499612792927&rtpof=true&sd=true" target="_blank" rel="noopener" style="background:linear-gradient(180deg,#fff,var(--terra2))"><b>🎁 AI Prompt Vault — Free</b><span>20 ready-to-copy AI prompts. Enter your email and it's yours, instantly.</span></a>
 <a id="res-escape-room" data-key="escape-room" class="resource" href="/escape-room-grade6-7" target="_blank" rel="noopener" style="background:linear-gradient(180deg,#fff,var(--sage2))"><b>🎁 FREEBIE: Escape Room</b><span>A playable Grade 6–7 ELA escape room to break the ice on day one — vocabulary, grammar, and story elements.</span></a>
 <div id="res-lesson-plan-template" data-key="lesson-plan-template" class="resource"><b>📥 Free Lesson Plan Template</b><span>Lead magnets, calendars, planners, and quick teacher wins.</span><a class="kofi-cta" href="https://docs.google.com/document/d/1bs_sJq8F0vyskMpGnXG4r47lxXqfO7Uy/edit?usp=sharing&ouid=111561370499612792927&rtpof=true&sd=true" target="_blank" rel="noopener">Browse the Template →</a></div>

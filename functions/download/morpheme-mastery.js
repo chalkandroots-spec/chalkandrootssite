@@ -54,10 +54,45 @@ async function getArchive(env){
     return bytes;
   }catch{return null;}
 }
+
+// The public catalog uses this entry point so nobody is sent to a live
+// Payment Link until the owner has completed and verified paid fulfillment.
+const CHECKOUT_URL = 'https://buy.stripe.com/4gM00k4USclN1IC3Qg3cc04';
+const SUCCESS_URL = 'https://chalkandroots.com/download/morpheme-mastery?session_id={CHECKOUT_SESSION_ID}';
+function checkoutClosed(){
+  return page(503,'Morpheme Mastery checkout is not open yet',
+    '<p>The $5 premium vocabulary pack is listed, but secure download delivery is not ready. No payment has been taken here.</p><p><a class="button" href="/free/cognate-connect/">Explore the free Cognate Connect activity</a></p>');
+}
+async function checkoutReady(env, fetcher=fetch) {
+  const key=env.STRIPE_MORPHEME_READ_KEY;
+  // Enable only after the delivery configuration and fulfillment events have
+  // been verified by the owner. Never put the restricted key in GitHub.
+  if(env.MORPHEME_CHECKOUT_READY!=='1'||typeof key!=='string'||!/^rk_live_[A-Za-z0-9]+$/.test(key))return false;
+  if(!await getArchive(env))return false;
+  try{
+    const headers={Authorization:'Bearer '+key};
+    const options={headers,redirect:'error',cache:'no-store'};
+    const linkResponse=await fetcher('https://api.stripe.com/v1/payment_links/'+encodeURIComponent(PAYMENT_LINK),options);
+    if(!linkResponse.ok)return false;
+    const link=await linkResponse.json();
+    if(link.id!==PAYMENT_LINK||link.active!==true||link.livemode!==true||
+       link.url!==CHECKOUT_URL||link.after_completion?.type!=='redirect'||
+       link.after_completion?.redirect?.url!==SUCCESS_URL)return false;
+    // Confirm the same restricted key can read Checkout Sessions. Do not
+    // retain, expose or use any customer/session data from this permission check.
+    const sessionsResponse=await fetcher('https://api.stripe.com/v1/checkout/sessions?limit=1&payment_link='+encodeURIComponent(PAYMENT_LINK),options);
+    return sessionsResponse.ok;
+  }catch{return false;}
+}
+
 export async function onRequest(context) {
   const {request,env}=context;
   if(request.method!=='GET')return new Response('Method not allowed',{status:405,headers:{...BASE_HEADERS,Allow:'GET'}});
   const url=new URL(request.url);
+  if(url.searchParams.get('checkout')==='1'){
+    if(!await checkoutReady(env))return checkoutClosed();
+    return new Response(null,{status:303,headers:{...BASE_HEADERS,Location:CHECKOUT_URL}});
+  }
   const fromStripe=url.searchParams.has('session_id');
   const id=fromStripe?url.searchParams.get('session_id'):cookieValue(request);
   if(!id||!SESSION_RE.test(id))return blocked();
